@@ -1,24 +1,238 @@
-<!-- 
-HTML Template for Missions, delete and replace with mission HTML
--->
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <title>Gnius Club</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Playbook - Preescolar Sesión 21</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-
 <body>
-  <h1>
-    Playbook HTML Placeholder Template
-  </h1>
-  <p>
-    Replace with actual playbook code.
-  </p>
-  <script src="script.js"></script>
+<header>
+<h1><span class="book-icon">📋</span> <strong>Playbook Sesión 21 Kínder 1</strong></h1>
+<div class="header-widgets">
+<div class="timer-container">
+<span id="timer">⏱️ 00:00</span>
+<button id="startStop">Start</button>
+<button id="reset">Reset</button>
+</div>
+<div class="theme-toggle">
+<i class="fas fa-sun"></i>
+<label class="switch">
+<input type="checkbox" id="theme-toggle-input">
+<span class="slider round"></span>
+</label>
+<i class="fas fa-moon"></i>
+</div>
+</div>
+</header>
+<div class="main-container">
+<aside class="activity-list">
+<h2>Actividades</h2>
+<ul>
+<li><a href="#activity-0">📝</a></li>
+<li><a href="#activity-1">1</a></li>
+<li><a href="#activity-2">2</a></li>
+<li><a href="#activity-3">3</a></li>
+<li><a href="#activity-4">4</a></li>
+</ul>
+<div class="sidebar-info">
+<p>💡 Cada actividad está diseñada para ser lúdica y captar la atención de los más pequeños.</p>
+<p>⏱️ Los tiempos son una guía. Sé flexible y adáptate al ritmo del grupo.</p>
+</div>
+</aside>
+<main class="content">
+<div class="progress-bar">
+<div class="progress"></div>
+</div>
+<button id="toggle-dialogues">Mostrar todos los diálogos</button>
+<div class="activity-card" id="activity-0">
+<h2><span class="book-icon">📝</span> De un Vistazo: Misión: ¡Aventuras Robot-Narrativas!</h2>
+<p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para esta aventura de aprendizaje.</p>
+<div class="overview-table-container">
+<table>
+<thead>
+<tr>
+<th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+<th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<strong>Objetivos de Aprendizaje:</strong>
+<ul>
+<li>Combinar la narrativa (Set de Personas) con la programación (Kinderbot) de forma libre.</li>
+<li>Crear historias interactivas donde los personajes programan robots para resolver problemas.</li>
+<li>Fomentar la creatividad, la narrativa y el pensamiento computacional integrado.</li>
+</ul>
+<strong>Secuencia Didáctica de la Misión:</strong>
+<ul>
+<li>⚡ Actividad 1: Bienvenida y Calentamiento Cerebral</li>
+<li>⚡ Actividad 2: Planteamiento del Reto y Cuento</li>
+<li>⚡ Actividad 3: ¡Manos a la Obra! (Actividad Principal)</li>
+<li>⚡ Actividad 4: Puesta en Común y Cierre de la Misión</li>
+</ul>
+<strong>Entregable Clave:</strong>
+<ul>
+<li>Creación de un escenario con narrativa coherente.</li>
+<li>Integración funcional de Kinderbot como personaje programado en la historia.</li>
+<li>Demostración de la combinación de juego de roles y lógica de programación.</li>
+</ul>
+</td>
+<td>
+<strong>Materiales Específicos:</strong>
+<ul>
+<li>Todos los materiales: Kinderbot, Set de Personas, LEGO Duplo, tarjetas GCS.</li>
+</ul>
+<strong>Preparación Previa para ESTA Sesión:</strong>
+<ol>
+<li><strong>Revisión de Materiales:</strong> Asegurar que todos los materiales estén completos, limpios y listos para ser repartidos.</li>
+<li><strong>Preparación del Espacio:</strong> Organizar el aula para facilitar la actividad (círculo en el suelo, mesas de trabajo, espacio para moverse). Asegúrate de tener suficiente espacio para que los niños construyan y prueben sus creaciones.</li>
+<li><strong>Familiarización:</strong> Leer el playbook completo para entender el flujo narrativo, los diálogos y las transiciones. Tener clara la historia o el reto que se presentará. Practica contar la historia de introducción para que suene emocionante y natural.</li>
+<li><strong>Prueba de Kinderbot:</strong> Asegúrate de que los Kinderbots estén cargados y funcionen correctamente, y de que las tarjetas GCS estén organizadas y a mano.</li>
+</ol>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="activity-card" id="activity-1">
+<h2>⚡ Actividad 1: ¡Bienvenida al Taller de Historias y Robots! ⏰ 5 min</h2>
+<p>¡Órale, chavos! Nos preparamos para arrancar una aventura donde nuestras historias más padres se van a juntar con la magia de la programación. ¡Prepárense para crear!</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: ¡Hola, Superhéroes de la Imaginación! ⏰ 2 min (Proyectar Diapositiva 1)</h3>
+<p>Con una sonrisa de oreja a oreja, el facilitador da la bienvenida a los pequeños exploradores, creando un ambiente de entusiasmo y curiosidad. Invita a los niños a sentarse en un círculo en el suelo o en sus lugares designados para empezar la aventura.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Qué onda, superhéroes de la imaginación! ¡Bienvenidos al taller de las historias y los robots! ¿Quién está listo para una aventura que nos va a volar la cabeza? ¡Súper! Hoy vamos a descubrir cómo nuestras ideas más locas, nuestros cuentos más divertidos, pueden cobrar vida de una manera muy, muy especial, ¡con la ayuda de unos amigos muy tecnológicos! ¿Están listos para crear magia? ¡Vamos a calentar esos cerebritos!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: La Historia del Kinderbot Limpiador ⏰ 3 min (Proyectar Diapositiva 2)</h3>
+<p>El facilitador cuenta una historia corta y emocionante para encender la chispa creativa de los niños, conectando la narrativa con la idea de programación y resolución de problemas. Haz pausas para que los niños puedan interactuar y adivinar qué pasará.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">Les voy a contar algo que me pasó una vez: ¡Imaginen a la familia LEGO! ¿Los conocen? ¡Claro! Pues ellos estaban jugando con muchísimos bloques, ¡pero muchísimos! Y de repente, ¡zas! Los bloques se cayeron por todos lados, ¡un verdadero relajo! La mamá LEGO dijo: "¡Oh, no! ¿Quién nos ayudará a limpiar todo este desorden?" Y el papá LEGO tuvo una idea brillante: "¡Ya sé! ¡Le pediremos ayuda a nuestro amigo Kinderbot!". Pero, ¿cómo le pedirían ayuda a Kinderbot? ¿Creen que Kinderbot puede entender si solo le decimos "Limpia, por favor"? ¡Nooo! ¡La familia LEGO tuvo que PROGRAMAR a Kinderbot! Le dieron instrucciones paso a paso: "Primero, ve hacia la izquierda. Luego, levanta el bloque rojo. Después, llévalo al cesto azul." ¡Y así, programando, Kinderbot recogió todos los bloques! ¡Fue increíble! ¿Se imaginan crear sus propias historias donde ustedes son los que programan a los robots para resolver problemas? ¡Pues hoy es el día! ¡Ándenle, vamos a empezar nuestra propia aventura!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-2">
+<h2>⚡ Actividad 2: ¡Desafío Creativo: Diseña tu Aventura Robot-Mágica! ⏰ 5 min</h2>
+<p>Hoy, cada equipo se convertirá en un ¡arquitecto de mundos y un director de cine! Vamos a mezclar la imaginación más grande con la lógica de la programación para crear algo ¡padrísimo!</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: ¡El Gran Reto de los Inventores! ⏰ 2 min (Proyectar Diapositiva 3)</h3>
+<p>El facilitador explica el gran reto de la sesión, dejando claro que la creatividad es el ingrediente principal y que Kinderbot será un personaje clave en sus historias. Anima a los niños a pensar en grandes ideas.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Atención, equipo de inventores y narradores! ¿Están listos para el desafío de hoy? ¡Uf, es un reto gigantesco, pero sé que ustedes pueden! Su misión, si deciden aceptarla, es la siguiente: en este "Laboratorio de Inventores", van a usar su imaginación para crear un mundo entero. ¡Un mundo hecho por ustedes! Luego, van a inventar una historia súper divertida o emocionante que pase en ese mundo. Y lo más, más, más emocionante: ¡su amigo Kinderbot no se queda fuera! ¡Va a ser un personaje súper importante en su historia, y ustedes lo van a programar para que haga cosas increíbles! ¿Listos para darle vida a sus ideas? ¡Venga esa energía!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: Nuestros Materiales Mágicos ⏰ 3 min (Proyectar Diapositiva 4)</h3>
+<p>Presenta los materiales que usarán y explica brevemente cómo cada uno encaja en el desafío: LEGO Duplo para construir el escenario, Set de Personas para los personajes y Kinderbot para la programación interactiva. Asegúrate de que todos los niños puedan ver los materiales mientras los mencionas.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">Para esta misión especial, tenemos herramientas mágicas: primero, ¡nuestros bloques de LEGO Duplo! Con ellos, van a construir el escenario de su historia. ¿Será un castillo, un bosque encantado, una ciudad futurista? ¡Ustedes deciden! Segundo, ¡nuestro Set de Personas! Aquí encontrarán a los personajes que van a vivir en su mundo. ¿Quiénes serán los protagonistas? ¿Quizás una familia de exploradores o unos amigos animales? ¡Imaginen sus aventuras! Y por último, pero no menos importante, ¡nuestro Kinderbot y sus tarjetas mágicas! Kinderbot será un personaje más en su historia, ¡pero un personaje que ustedes van a controlar con sus programas! ¿Cómo lo van a programar para que ayude a sus personajes? ¡Esa es la parte más divertida! ¡Ahora, a sus estaciones de inventores! ¡Vamos a construir!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-3">
+<h2>⚡ Actividad 3: ¡Manos a la Obra: Construyendo Mundos y Programando Héroes! ⏰ 25 min</h2>
+<p>¡Es la hora de la acción! Dejen volar esa imaginación, construyan los escenarios más chidos y enseñen a nuestros amigos robots a ser los protagonistas más inteligentes de sus propias historias.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: ¡Arquitectos de Mundos! ⏰ 5 min (Proyectar Diapositiva 5)</h3>
+<p>El facilitador guía a los niños para que comiencen a construir sus escenarios con Duplo. Anímales a pensar en los detalles del lugar donde ocurrirá su historia. Circula por los grupos ofreciendo ideas o haciendo preguntas como: "¿Qué tipo de lugar estás construyendo? ¿Quién vive aquí? ¿Qué características especiales tiene tu mundo?"</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Ándenle, artistas! ¡Es momento de empezar a construir! ¡Usen todos los bloques de Duplo que quieran! ¿Qué mundo van a crear hoy? ¿Será una casa gigante con muchas habitaciones secretas? ¿Un castillo misterioso en la cima de una montaña? ¿O un bosque lleno de animales y árboles mágicos? ¡Ustedes mandan! Recuerden, este es el lugar donde su historia va a cobrar vida. ¡Construyan con mucha energía e imaginación!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: ¡Personajes en Acción! ⏰ 5 min (Proyectar Diapositiva 6)</h3>
+<p>Una vez que el escenario está tomando forma, el facilitador indica a los niños que seleccionen los personajes del Set de Personas que darán vida a su aventura. Anímales a pensar en qué están haciendo los personajes en ese escenario y qué problema o aventura podrían enfrentar. "¿Quiénes son tus personajes? ¿Qué están haciendo en este lugar? ¿Tienen algún problema que resolver o una misión que cumplir?"</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Excelente trabajo con sus mundos! Ahora, es tiempo de elegir a los protagonistas de su historia. ¡Busquen en el Set de Personas a los personajes que más les gusten! ¿Quiénes serán los héroes? ¿Tal vez una princesa valiente y un caballero? ¿O un científico loco y su ayudante? ¡Pónganlos en su escenario! Y piensen: ¿Qué está pasando con ellos? ¿Están buscando algo? ¿Necesitan ayuda? ¡Empiecen a imaginar qué aventura van a vivir!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 3: ¡Kinderbot al Rescate! ⏰ 15 min (Proyectar Diapositiva 7)</h3>
+<p>Este es el momento central de la actividad. El facilitador circula por el "Laboratorio de Inventores", observando el progreso, ofreciendo apoyo y haciendo preguntas abiertas para estimular la creatividad y el pensamiento computacional. El objetivo es que los niños integren a Kinderbot como un personaje programado que ayuda a resolver un problema o avanza la historia. Recuérdales usar las tarjetas GCS para programar a Kinderbot.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Uff, qué historias tan padres están saliendo! ¡Me encanta ver cómo construyen y cómo sus personajes cobran vida! Oigan, ¿y ya pensaron cómo Kinderbot va a ayudar en su historia? ¡Recuerden que Kinderbot es nuestro amigo robot que podemos programar! ¿Qué problema va a resolver? ¿Quizás va a entregar un mensaje secreto a un personaje que está lejos? ¿O va a mover un objeto pesado que nadie puede levantar? ¿Quizás va a bailar para celebrar después de que el problema se resuelva? ¡Piénsenle! ¡Qué gran idea! ¿Y cómo lo van a programar? ¿Qué tarjetas GCS van a usar para que haga lo que quieren? ¡Recuerden que las tarjetas son las instrucciones para Kinderbot! Si Kinderbot no hace lo que quieren, ¿qué pueden hacer? ¡Claro, pueden cambiar las tarjetas! ¿Y qué creen que pasaría si Kinderbot tuviera un 'pitfall' en su programa y se equivocara? ¡Jajaja! ¿Cómo lo arreglarían? ¡Recuerden que ustedes son los magos de la programación! ¡Sigan así, súper bien! ¡Estoy ansioso por ver cómo Kinderbot se vuelve el héroe de su historia!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-4">
+<h2>⚡ Actividad 4: ¡Misión Cumplida: Compartiendo Nuestras Creaciones Estelares! ⏰ 5 min</h2>
+<p>¡Es la hora de los aplausos! Vamos a celebrar todas las historias increíbles que creamos y a mostrar cómo nuestros robots se convirtieron en los héroes que programamos.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: ¡El Gran Espectáculo de Historias! ⏰ 3 min (Proyectar Diapositiva 8)</h3>
+<p>El facilitador invita a 2 o 3 equipos a compartir sus historias con el grupo. Anímales a explicar qué construyeron, quiénes eran sus personajes, qué problema enfrentaron y, lo más importante, cómo usaron a Kinderbot y qué problema resolvió. Guía a los demás niños a escuchar con atención y dar aplausos al final.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Atención, atención, equipo de genios! ¡La hora de brillar ha llegado! ¡Estoy seguro de que crearon las historias más asombrosas! ¿Quién quiere ser el primero en compartir su increíble historia con todos nosotros? ¡No se me amontonen, eh! Cuéntenos: ¿qué mundo construyeron? ¿Quiénes eran sus personajes, qué pasó en su aventura y cómo su amigo Kinderbot ayudó a que todo saliera de maravilla? ¡Muéstrennos cómo lo programaron! ¡Estamos ansiosos por escuchar y ver sus creaciones! ¡Un aplauso muy fuerte para el equipo que va a compartir!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: ¡Aplausos para los Genios! ⏰ 2 min (Proyectar Diapositiva 9)</h3>
+<p>El facilitador felicita a todos los niños por su increíble creatividad y esfuerzo, reforzando la importancia de fusionar la imaginación con la tecnología. Destaca cómo todos trabajaron juntos para crear y programar.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡WOW! ¡Qué historias tan, pero tan impresionantes! ¡Cada uno de ustedes es un artista, un inventor y un programador increíble! ¡Un aplauso enorme para todos ustedes, mis campeones de la creatividad! Hoy fusionamos mundos, ¿verdad? ¡Nuestras ideas más locas se juntaron con la inteligencia de los robots y creamos cosas espectaculares! Vieron cómo sus personajes y sus robots se unieron para resolver problemas y vivir aventuras. ¡MISIÓN CUMPLIDA, EQUIPO! Son unos genios para contar historias y para programar. ¡Me siento súper orgulloso de ustedes! ¡Recuerden que su imaginación no tiene límites y que pueden crear cosas asombrosas! ¡Nos vemos en la próxima aventura!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<script src="script.js"></script>
 </body>
-
 </html>
